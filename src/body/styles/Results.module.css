@@ -1,0 +1,14 @@
+.results{
+    padding: 1rem;
+    display: flex;
+}
+
+
+.innerCard {
+    border-radius: 5px;
+    border: 1px solid white;
+}
+
+.card{
+    padding: 1vh;
+}

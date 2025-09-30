@@ -1,0 +1,8 @@
+.roundEdge {
+    border-radius: 5px;
+    border: 1px solid olivedrab;
+}
+
+.movieName{
+    height: 4vh;
+}
